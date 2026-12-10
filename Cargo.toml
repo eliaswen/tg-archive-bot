@@ -16,7 +16,7 @@ axum = { version = "=0.8.9", features = ["form"] }
 axum-extra = { version = "=0.12.6", features = ["cookie"] }
 chrono = "=0.4.45"
 chrono-tz = "=0.10.4"
-ipnet = "=2.12.2"
+ipnet = "=2.12.3"
 image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp"] }
 libloading = "=0.9.1"
 ndarray = "=0.17.2"
